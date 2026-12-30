@@ -1,0 +1,9 @@
+# Releases holds that never became an order, one hour after the last change
+INSERT_UPDATE ServicelayerJob; code[unique = true]     ; springId
+                             ; easyWalletForgottenHolds ; easyWalletForgottenHoldsJob
+
+INSERT_UPDATE CronJob; code[unique = true]             ; job(code)                ; sessionLanguage(isoCode)[default = en]
+                     ; easyWalletForgottenHoldsCronJob ; easyWalletForgottenHolds ;
+
+INSERT_UPDATE Trigger; cronJob(code)[unique = true]    ; cronExpression   ; active; maxAcceptableDelay
+                     ; easyWalletForgottenHoldsCronJob ; 0 0/10 * * * ? ; true  ; -1

@@ -1,0 +1,10 @@
+REMOVE EasyRest; name[unique = true]
+               ; easyWallets
+               ; easyWalletPlaced
+               ; easyWalletCart
+               ; easyWalletSelect
+               ; easyWalletDelivery
+               ; easyWalletOrder
+
+REMOVE EasyRestGroup; name[unique = true]
+                    ; Easy Wallets

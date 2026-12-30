@@ -1,0 +1,26 @@
+{
+    "groupId": "com.github.panwaramit.easy",
+    "id": "easygooglepay",
+    "name": "Easy Google Pay",
+    "version": "1.0.0",
+    "easyVersion": "2612",
+    "description": "Offers Google Pay in the storefront: on the payment page, and as \"Buy with Google Pay\".",
+    "documentation": "https://github.com/panwar-amit/easy-payments/blob/main/easygooglepay/README.md",
+    "authors": [
+        "Amit Panwar"
+    ],
+    "vendor": "Amit Panwar",
+    "tags": [
+        "payment",
+        "googlepay",
+        "stripe"
+    ],
+    "requires": {
+        "easy": [
+            "com.github.panwaramit.easy:easywallets"
+        ],
+        "commerce": [
+            "payment"
+        ]
+    }
+}

@@ -1,0 +1,362 @@
+{
+  "itemtypes": [
+    {
+      "code": "EasyWalletPaymentInfo",
+      "name": [
+        {
+          "lang": "en",
+          "value": "Wallet payment"
+        }
+      ],
+      "autocreate": "true",
+      "generate": "true",
+      "superType": "CreditCardPaymentInfo",
+      "superTypeModelClass": "de.hybris.platform.core.model.order.payment.CreditCardPaymentInfoModel",
+      "modelClassName": "EasyWalletPaymentInfoModel",
+      "attributes": [
+        {
+          "qualifier": "wallet",
+          "type": "java.lang.String",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Wallet"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_wallet"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "true",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "walletPaymentMethod",
+          "type": "java.lang.String",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Payment method at Stripe"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_walletpaymentmethod"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "true",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        }
+      ]
+    },
+    {
+      "code": "EasyWalletCheckout",
+      "name": [
+        {
+          "lang": "en",
+          "value": "Wallet checkout"
+        }
+      ],
+      "autocreate": "true",
+      "generate": "true",
+      "superType": "GenericItem",
+      "modelClassName": "EasyWalletCheckoutModel",
+      "deployment": {
+        "table": "easywalletcheckouts",
+        "typecode": "28751"
+      },
+      "attributes": [
+        {
+          "qualifier": "cartGuid",
+          "type": "java.lang.String",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Cart"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_cartguid"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "false",
+            "write": "false",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "checkoutStatus",
+          "type": "java.lang.String",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Status"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_checkoutstatus"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "true",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "attempt",
+          "type": "java.lang.Integer",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Attempt"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_attempt"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "true",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "paymentMethod",
+          "type": "java.lang.String",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Payment method at Stripe"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_paymentmethod"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "true",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "payment",
+          "type": "java.lang.String",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Payment at Stripe"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_payment"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "true",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "fingerprint",
+          "type": "java.lang.String",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Fingerprint of the cart"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_fingerprint"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "true",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "amount",
+          "type": "java.lang.Long",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Amount in minor units"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_amount"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "true",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "currency",
+          "type": "java.lang.String",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Currency"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_currency"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "true",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "orderCode",
+          "type": "java.lang.String",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Order"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_ordercode"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "true",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "orderGuid",
+          "type": "java.lang.String",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Order GUID"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_orderguid"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "true",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        },
+        {
+          "qualifier": "changedAt",
+          "type": "java.lang.Long",
+          "name": [
+            {
+              "lang": "en",
+              "value": "Last change"
+            }
+          ],
+          "persistence": {
+            "type": "property",
+            "column": "p_changedat"
+          },
+          "modifiers": {
+            "unique": "false",
+            "initial": "true",
+            "optional": "true",
+            "write": "true",
+            "partof": "false",
+            "read": "true",
+            "search": "true",
+            "encrypted": "false"
+          }
+        }
+      ],
+      "indexes": [
+        {
+          "name": "easyWalletCartIdx",
+          "unique": "true",
+          "keys": [
+            {
+              "attribute": "cartGuid"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

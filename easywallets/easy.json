@@ -1,0 +1,30 @@
+{
+    "groupId": "com.github.panwaramit.easy",
+    "id": "easywallets",
+    "name": "Easy Wallets",
+    "version": "1.0.0",
+    "easyVersion": "2612",
+    "description": "What Google Pay and Apple Pay have in common: puts the money on hold with Stripe, places the order, and takes, releases or pays back the money later.",
+    "documentation": "https://github.com/panwar-amit/easy-payments/blob/main/easywallets/README.md",
+    "authors": [
+        "Amit Panwar"
+    ],
+    "vendor": "Amit Panwar",
+    "tags": [
+        "payment",
+        "stripe",
+        "occ"
+    ],
+    "requires": {
+        "commerce": [
+            "easyrest",
+            "easyrestocc",
+            "payment",
+            "commercewebservicescommons",
+            "commercefacades",
+            "warehousing",
+            "yacceleratorordermanagement"
+        ]
+    },
+    "requiredForStartup": true
+}

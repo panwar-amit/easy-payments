@@ -1,0 +1,11 @@
+INSERT_UPDATE EasyRestGroup; name[unique = true]
+                           ; Easy Wallets
+
+# As in the rest of OCC, guests have no sign-in. For addresses with users and carts, SAP's own filters check that both belong to the caller.
+INSERT_UPDATE EasyRest; name[unique = true]  ; easyRestGroup(name) ; path[unique = true]                                              ; method(code)[unique = true]; format(code); contentType(code); authenticationMethod(code); type(code)    ; csrf  ; cacheControl(code); springBean
+                      ; easyWallets          ; Easy Wallets        ; {baseSiteId}/easy/wallets                                        ; GET                        ; NONE        ; JSON             ; NONE                      ; EASY_REST_OCC ; false ; NO_STORE          ; easyWalletsController
+                      ; easyWalletPlaced     ; Easy Wallets        ; {baseSiteId}/easy/wallets/placed                                 ; POST                       ; JSON        ; JSON             ; NONE                      ; EASY_REST_OCC ; false ; NO_STORE          ; easyWalletPlacedController
+                      ; easyWalletCart       ; Easy Wallets        ; {baseSiteId}/users/{userId}/carts/{cartId}/easy/wallets/cart     ; GET                        ; NONE        ; JSON             ; NONE                      ; EASY_REST_OCC ; false ; NO_STORE          ; easyWalletCartController  
+                      ; easyWalletSelect     ; Easy Wallets        ; {baseSiteId}/users/{userId}/carts/{cartId}/easy/wallets/select   ; POST                       ; JSON        ; JSON             ; NONE                      ; EASY_REST_OCC ; false ; NO_STORE          ; easyWalletSelectController
+                      ; easyWalletDelivery   ; Easy Wallets        ; {baseSiteId}/users/{userId}/carts/{cartId}/easy/wallets/delivery ; POST                       ; JSON        ; JSON             ; NONE                      ; EASY_REST_OCC ; false ; NO_STORE          ; easyWalletDeliveryController
+                      ; easyWalletOrder      ; Easy Wallets        ; {baseSiteId}/users/{userId}/carts/{cartId}/easy/wallets/order    ; POST                       ; JSON        ; JSON             ; NONE                      ; EASY_REST_OCC ; false ; NO_STORE          ; easyWalletOrderController

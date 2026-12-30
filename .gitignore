@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+*.iml
+.vscode/
+*.p12
+*.jks
+*.pem
+local.properties
+.gradle/
+build/
