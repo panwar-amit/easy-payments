@@ -4,8 +4,8 @@ Google Pay and Apple Pay for SAP Commerce, next to the payment by card that the 
 
 | Extension | Does | Library for the storefront |
 |---|---|---|
-| [easygooglepay](easygooglepay/README.md) | Offers Google Pay | [easy-google-pay-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-google-pay) |
-| [easyapplepay](easyapplepay/README.md) | Offers Apple Pay | [easy-apple-pay-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-apple-pay) |
+| [easygooglepay](easygooglepay/README.md) | Offers Google Pay | [@amitpanwar/easy-google-pay-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-google-pay) |
+| [easyapplepay](easyapplepay/README.md) | Offers Apple Pay | [@amitpanwar/easy-apple-pay-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-apple-pay) |
 | [easywallets](easywallets/README.md) | What both need: the payment, the order, and the money afterwards | |
 
 Customers can use a wallet in two ways:

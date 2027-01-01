@@ -6,7 +6,7 @@ Offers Google Pay in the storefront: on the payment page, and as "Buy with Googl
 
 1. Set up and install [easywallets](../easywallets/README.md).
 2. Install this extension, as the [main README](../README.md) says.
-3. Add the library [easy-google-pay-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-google-pay) to the storefront.
+3. Add the library [@amitpanwar/easy-google-pay-sap](https://github.com/panwar-amit/spartacus-libraries/tree/main/projects/easy-google-pay) to the storefront.
 
 ## Try it
 
